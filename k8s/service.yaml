@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cloud-health-service
+  namespace: operations-demo
+spec:
+  selector:
+    app: cloud-health-service
+  ports:
+  - port: 80
+    targetPort: 8080
+  type: ClusterIP
